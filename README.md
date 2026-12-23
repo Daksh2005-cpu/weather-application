@@ -33,16 +33,18 @@ The application allows users to search for any city and view its current weather
 - Open-Meteo Weather API
 - Visual Studio Code
 
+
 ## 📸 Project Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### 2. Search Weather
-![Search Weather](screenshots/search-weather.png)
+![Search Weather](search-weather.png)
 
 ### 3. Weather Forecast
-![Weather Forecast](screenshots/forecast.png)
+![Weather Forecast](forecast.png)
+
 
 ## ⚙️ How It Works
 
