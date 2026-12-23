@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>🌤️ Weather App</h2>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="search-weather.html">🔍 Search Weather</a>
+            <a href="forecast.html" class="active">📅 Weather Forecast</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="header">
+            <h1>Weather Forecast</h1>
+            <p>Check the 5-Day Weather Forecast</p>
+        </header>
+
+        <div class="container">
+
+            <section class="search-section">
+                <input type="text" id="cityInput"
+                    placeholder="Enter city name...">
+
+                <button id="searchBtn">Search</button>
+            </section>
+
+            <p id="message"></p>
+
+            <section class="forecast-section">
+                <h2>5-Day Weather Forecast</h2>
+
+                <div class="forecast-container" id="forecastContainer">
+                    <p>Loading forecast...</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
