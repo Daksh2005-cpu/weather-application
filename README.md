@@ -92,9 +92,6 @@ Weather-Application/
 
 **Daksh Mathur**
 
-Frontend Development Project
-
-**Technologies:** HTML, CSS, JavaScript
 
 ## 🔗 Live Demo
 
