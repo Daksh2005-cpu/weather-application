@@ -95,4 +95,4 @@ Weather-Application/
 
 ## 🔗 Live Demo Link
 
-Coming Soon
+https://daksh2005-cpu.github.io/weather-application/
