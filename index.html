@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Application Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>🌤️ Weather App</h2>
+
+        <nav>
+            <a href="index.html" class="active">🏠 Dashboard</a>
+            <a href="search-weather.html">🔍 Search Weather</a>
+            <a href="forecast.html">📅 Weather Forecast</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="header">
+            <h1>Weather Application</h1>
+            <p>Get Real-Time Weather Updates</p>
+        </header>
+
+        <div class="container">
+
+            <section class="search-section">
+                <input type="text" id="cityInput"
+                    placeholder="Enter city name...">
+                <button id="searchBtn">Search</button>
+            </section>
+
+            <section class="weather-card">
+
+                <div class="weather-main">
+                    <h2 id="cityName">Jaipur</h2>
+                    <h1 id="temperature">--°C</h1>
+                    <h3 id="weatherCondition">Search a city</h3>
+                    <div id="weatherIcon">🌤️</div>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail-box">
+                        <span>💧 Humidity</span>
+                        <h3 id="humidity">--%</h3>
+                    </div>
+
+                    <div class="detail-box">
+                        <span>💨 Wind Speed</span>
+                        <h3 id="windSpeed">-- km/h</h3>
+                    </div>
+
+                    <div class="detail-box">
+                        <span>🌡️ Feels Like</span>
+                        <h3 id="feelsLike">--°C</h3>
+                    </div>
+                </div>
+
+            </section>
+
+            <p id="message"></p>
+
+            <section class="forecast-section">
+                <h2>5-Day Weather Forecast</h2>
+                <div class="forecast-container" id="forecastContainer">
+                    <p>Loading forecast...</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
